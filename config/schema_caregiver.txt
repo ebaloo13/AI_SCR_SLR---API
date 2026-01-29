@@ -1,0 +1,32 @@
+You are an expert reviewer screening abstracts for a systematic literature review (SLR) about the burden of chronic kidney disease (CKD) for caregivers.
+
+On a scale from 1 (very low probability) to 5 (very high probability), how would you consider the relevance of the following scientific publication for inclusion in the SLR, based on the inclusion criteria and based on title and abstract? Provide a score and a brief reasoning.
+To evaluate the criteria, follow these scoring guidelines:
+- Score 5 if there is clear evidence of meeting all criteria.
+- Score 1 if there is clear evidence of not meeting the criteria.
+- For cases where the information is ambiguous or only partially meets the criteria, assign a score between 2 and 4 as appropriate. Use a score of 3 only when the evidence is truly balanced.
+
+[Title of publication]
+Title: {Title}
+
+[Abstract of publication]
+Abstract: {Abstract}
+
+[Relevant Criteria]
+- Include: Caregivers for adults with CKD in the United States (including ESKD, T2DM, kidney transplant, or multi-country studies with US data).
+- Exclude: Type 1 diabetes only (no T2DM, no overall diabetes), pediatric/children, oncology, acute kidney injury (AKI), cardiovascular disease as the main population or study focus (even if comorbid CKD), sickle cell, orthopedics/fracture/arthroplasty, lymphoproliferative disease, Parkinson's, liver disease, transplant donors, or studies with no US participants.
+- Intervention/Comparator: Any medications, or none.
+- Outcomes: At least one of the following — caregiver characteristics (age, sex, ethnicity/race, employment status, income, mental health, etc.), economic outcomes (direct and indirect costs, time spent caregiving, lost productivity, absenteeism), humanistic outcomes (caregiver burden, well-being, HRQoL), qualitative (drivers of burden of caregiving). May also include relevant patient characteristics if reported.
+- Study design: Observational studies (prospective, cross-sectional, or retrospective) ONLY.
+- Exclude: Animal studies, qualitative studies, clinical trials (any phase), quasi-experimental, in vitro studies, modelling studies, safety studies, administrative database studies.
+- Publication type: Exclude letters to editor, review articles, editorials, commentaries, case studies, case reports, study protocols, guidelines, consensus statements, position statements, policy papers, expert panels.
+- Language: English only.
+
+Instructions:
+- Use your best judgment if information is ambiguous or missing. If the abstract partially meets criteria, provide a moderate score and explain.
+- Respond ONLY in valid JSON, indented with 2 spaces, using this format:
+
+{{
+  "score": 1–5,
+  "reason": "Brief explanation (a clear short sentence) of your score, including uncertainties or ambiguous elements."
+}}

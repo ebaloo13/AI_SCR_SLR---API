@@ -1,0 +1,63 @@
+# Global flags
+version: "1.1"
+lang_check: true                # Check data frame to ensure they're in English
+
+# 1. Publication type / study-design exclusions 
+pub_design_exclude:
+  # Reviews and derivatives
+  - "\\breview\\b"
+  - "systematic\\s+review"
+  - "scoping\\s+review"
+  - "meta[- ]?analysis"
+  - "conference\\s+review"
+
+  # Case reports
+  - "case\\s+report"
+  - "case\\s+study"
+
+  # Clinical trials (any phase)
+  - "clinical\\s+trial"
+  - "phase\\s+[i-v]+"
+
+  # Irrelevant study designs
+  - "qualitative"
+  - "animal"
+  - "in\\s+vitro"
+  - "quasi[- ]?experimental"
+  - "model(l)?ing"
+  - "safety\\s+study"
+  - "administrative\\s+database"
+
+  # Opinion or policy documents
+  - "guideline"
+  - "consensus"
+  - "position\\s+statement"
+  - "policy"
+  - "expert\\s+panel"
+
+  # Miscellaneous
+  - "letter"
+  - "editorial"
+  - "commentary"
+  - "erratum"
+  - "retracted"
+
+# Population / focus exclusions (clear population mismatch) 
+population_exclude:
+  - "pediatric"  
+  - "children"
+  - "type\\s*1\\s*diabetes"
+  - "oncolog"                   # matches oncology, oncological, etc.
+  - "acute\\s+kidney\\s+injury"
+  - "cardiovascular\\s+disease"
+  - "sickle\\s+cell"
+  - "orthopedic"
+  - "fracture"
+  - "arthroplasty"
+  - "lymphoproliferative"
+  - "parkinson"
+  - "liver\\s+disease"
+  - "transplant"
+
+
+

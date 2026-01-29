@@ -1,0 +1,26 @@
+version: "1.4"
+lang_check: true
+
+pub_design_exclude:
+  - "\\bletter(s)?\\b"
+  - "\\breview\\b"
+  - "systematic\\s+review"
+  - "scoping\\s+review"
+  - "meta[- ]?analys(is|es)"
+  - "editorial(s)?"
+  - "comment(ary|aries)?"
+  - "case\\s+report(s)?"
+  - "case\\s+study(studies)?"
+  - "study\\s+protocol"
+  - "guideline(s)?"
+  - "consensus"
+  - "position\\s+statement"
+  - "policy\\s+paper"
+  - "expert\\s+panel"
+  - "erratum"
+  - "retracted"
+
+population_exclude:
+  - "type\\s*1\\s*diabetes(?!.*type\\s*2)"
+  - "pediatric"
+  - "children"
